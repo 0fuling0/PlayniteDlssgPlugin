@@ -7,7 +7,7 @@
 ## Overview
 Playnite DLSSG Plugin deploys DLSSG SM86 files (a proxy DLL, `dlssg_sm86.ini` and the `dlssg_sm86` folder) to game directories containing `nvngx_dlssg.dll`.
 
-Based on [sdli1995/dlssg_for_sm86](https://github.com/sdli1995/dlssg_for_sm86), bundled **dlssg_for_sm86 0.4.2**.
+Based on [sdli1995/dlssg_for_sm86](https://github.com/sdli1995/dlssg_for_sm86), bundled **dlssg_for_sm86 0.4.3**.
 
 > **0.4.x is not file-compatible with 0.3.x.** Since 0.4.0 the runtime, the backend and the kernel packs are no longer embedded in `version.dll`; they live in the `dlssg_sm86\` folder, so copying the DLL alone does nothing. This plugin deploys the whole folder.
 

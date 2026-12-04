@@ -22,7 +22,7 @@ namespace PlayniteDlssgPlugin
     internal static class ComponentCache
     {
         /// Upstream release this plugin's bundled payload and URLs are pinned to.
-        public const string UpstreamVersion = "0.4.2";
+        public const string UpstreamVersion = "0.4.3";
 
         private const string UpstreamRepo = "sdli1995/dlssg_for_sm86";
 

@@ -1,5 +1,12 @@
 AddonId: 'PlayniteDlssgPlugin_e3e4de51-1731-43fc-9008-d40767b4d513'
 Packages:
+  - Version: 1.8
+    RequiredApiVersion: 6.0.0
+    ReleaseDate: 2026-12-04
+    PackageUrl: 'https://github.com/0fuling0/PlayniteDlssgPlugin/releases/download/v1.8/PlayniteDlssgPlugin_e3e4de51-1731-43fc-9008-d40767b4d513_1_8.pext'
+    Changelog:
+      - Bundled dlssg_for_sm86 0.4.3 (was 0.4.2)
+      - '### 0.4.3 更新说明'
   - Version: 1.7
     RequiredApiVersion: 6.0.0
     ReleaseDate: 2026-11-21

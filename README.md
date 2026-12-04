@@ -7,7 +7,7 @@
 ## 简介
 Playnite DLSSG 插件，用于把 DLSSG SM86 文件（代理 DLL + `dlssg_sm86.ini` + `dlssg_sm86` 文件夹）部署到包含 `nvngx_dlssg.dll` 的游戏目录中。
 
-基于 [sdli1995/dlssg_for_sm86](https://github.com/sdli1995/dlssg_for_sm86) 项目，内置 **dlssg_for_sm86 0.4.2**。
+基于 [sdli1995/dlssg_for_sm86](https://github.com/sdli1995/dlssg_for_sm86) 项目，内置 **dlssg_for_sm86 0.4.3**。
 
 > **0.4.x 与 0.3.x 的文件结构不兼容。** 0.4.0 起运行库、后端、内核包都不再内嵌在 `version.dll` 里，而是放在 `dlssg_sm86\` 文件夹中——只复制 DLL 什么都不会发生。本版插件已按新结构释放整个文件夹。
 
